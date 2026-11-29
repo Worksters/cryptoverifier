@@ -64,6 +64,14 @@ CryptoVerifier is intended to support use cases including:
 - Legacy-system modernization
 - Security engineering and test environments
 - Compliance and cryptographic assurance activities
+  
+## Technical Documentation
+
+Additional technical documentation is available in the `docs` directory:
+
+- [Validation Methodology](docs/validation-methodology.md)
+- [Post-Quantum Readiness](docs/pqc-readiness.md)
+- [Test Categories](docs/test-categories.md)
 
 ## Project Status
 
