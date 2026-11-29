@@ -49,9 +49,10 @@ Development currently includes testing for:
 
 CryptoVerifier is being designed to help organizations evaluate the transition from classical cryptography toward hybrid and post-quantum cryptographic environments.
 
-Current development includes validation of TLS 1.3 environments using hybrid key exchange mechanisms involving ML-KEM.
+Current development includes test cases for TLS 1.3 hybrid key exchange involving ML-KEM, including expected negotiation behavior, classical-only attempts, and policy-enforcement scenarios.
 
 The objective is to provide independent evidence that expected cryptographic policies and negotiation behavior are actually occurring.
+
 
 ## Use Cases
 
