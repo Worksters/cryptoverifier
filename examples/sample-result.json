@@ -1,0 +1,52 @@
+{
+  "schema_version": "0.1",
+  "tool": "CryptoVerifier",
+  "status": "illustrative-example",
+  "target": {
+    "host": "example.invalid",
+    "port": 443,
+    "protocol": "TLS"
+  },
+  "tests": [
+    {
+      "id": "tls-version",
+      "expected": "TLSv1.3",
+      "observed": "TLSv1.3",
+      "result": "pass"
+    },
+    {
+      "id": "hybrid-key-exchange",
+      "expected": "hybrid classical + ML-KEM",
+      "observed": "hybrid negotiation available",
+      "result": "pass"
+    },
+    {
+      "id": "classical-only-attempt",
+      "expected": "policy-dependent",
+      "observed": "accepted",
+      "result": "review"
+    },
+    {
+      "id": "disallowed-parameter",
+      "expected": "rejected",
+      "observed": "rejected",
+      "result": "pass"
+    },
+    {
+      "id": "negative-key-share",
+      "expected": "controlled rejection",
+      "observed": "controlled rejection",
+      "result": "pass"
+    }
+  ],
+  "summary": {
+    "pass": 4,
+    "review": 1,
+    "fail": 0
+  },
+  "notes": [
+    "Illustrative example only.",
+    "Does not represent a production CryptoVerifier output format.",
+    "Does not represent a customer or operational environment."
+  ]
+}
