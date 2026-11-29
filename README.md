@@ -12,6 +12,26 @@ Modern systems increasingly depend on complex cryptographic configurations, evol
 
 CryptoVerifier is being developed to provide independent validation of that behavior.
 
+## Validation Flow
+
+**Target TLS Environment**  
+↓  
+**CryptoVerifier Test Engine**  
+↓  
+**TLS Protocol Validation**  
+**Key Exchange & Group Testing**  
+**Policy Enforcement**  
+**Post-Quantum / Hybrid Testing**  
+**Negative Test Cases**  
+↓  
+**Observed Cryptographic Behavior**  
+↓  
+**Validation Results**  
+↓  
+**Configuration Findings**  
+**Policy Compliance Findings**  
+**PQC Readiness Findings**
+
 ## Current Validation Areas
 
 Development currently includes testing for:
