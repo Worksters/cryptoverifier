@@ -8,7 +8,7 @@ The categories below describe the major areas of testing currently under develop
 
 ## TLS Protocol Tests
 
-These tests evaluate which TLS protocol versions are accepted or rejected by a target environment.
+This test category is intended to evaluate which TLS protocol versions are accepted or rejected by a target environment.
 
 Potential validation goals include:
 
@@ -19,7 +19,7 @@ Potential validation goals include:
 
 ## Cryptographic Group and Key Exchange Tests
 
-These tests evaluate how cryptographic groups and key exchange mechanisms behave during TLS negotiation.
+This test category is intended to evaluate how cryptographic groups and key exchange mechanisms behave during TLS negotiation.
 
 Potential validation goals include:
 
@@ -30,7 +30,7 @@ Potential validation goals include:
 
 ## Hybrid Post-Quantum Tests
 
-These tests evaluate environments using hybrid classical and post-quantum cryptographic mechanisms.
+This test category is intended to evaluate environments using hybrid classical and post-quantum cryptographic mechanisms.
 
 Areas of current interest include:
 
@@ -42,7 +42,7 @@ Areas of current interest include:
 
 ## Policy Enforcement Tests
 
-These tests evaluate whether cryptographic policy is enforced during protocol negotiation.
+This test category is intended to evaluate whether cryptographic policy is enforced during protocol negotiation.
 
 Examples may include:
 
@@ -68,7 +68,7 @@ Negative testing may include:
 
 ## Classical-Only Negotiation Tests
 
-These tests evaluate environments expected to support hybrid post-quantum operation by attempting classical-only negotiation.
+This test category is intended to evaluate environments expected to support hybrid post-quantum operation by attempting classical-only negotiation.
 
 Potential findings may include:
 
@@ -97,7 +97,7 @@ Potential areas of evaluation include:
 
 ## Validation Outputs
 
-Test results may be used to identify:
+Potential validation outputs may identify:
 
 - Expected behavior
 - Configuration findings
