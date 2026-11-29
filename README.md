@@ -1,2 +1,60 @@
-# cryptoverifier
-Independent cryptographic validation and post-quantum readiness testing for TLS environments.
+# CryptoVerifier
+
+**Independent cryptographic validation for modern and post-quantum TLS environments.**
+
+CryptoVerifier is a Worksters-developed cybersecurity capability designed to independently test cryptographic behavior, protocol configuration, policy enforcement, and post-quantum readiness across TLS environments.
+
+The project is focused on helping organizations determine whether cryptographic controls are operating as intended — not simply whether encryption is enabled.
+
+## Why CryptoVerifier
+
+Modern systems increasingly depend on complex cryptographic configurations, evolving standards, hybrid post-quantum mechanisms, and legacy infrastructure that may not provide clear evidence of what is actually being negotiated or enforced.
+
+CryptoVerifier is being developed to provide independent validation of that behavior.
+
+## Current Validation Areas
+
+Development currently includes testing for:
+
+- TLS protocol versions
+- Cryptographic groups and key exchange behavior
+- Hybrid post-quantum key exchange
+- Classical-only negotiation attempts
+- Policy-disallowed cryptographic parameters
+- Negative `key_share` behavior
+- Configuration and policy enforcement
+- Crypto-agility and migration readiness
+
+## Post-Quantum Readiness
+
+CryptoVerifier is being designed to help organizations evaluate the transition from classical cryptography toward hybrid and post-quantum cryptographic environments.
+
+Current development includes validation of TLS 1.3 environments using hybrid key exchange mechanisms involving ML-KEM.
+
+The objective is to provide independent evidence that expected cryptographic policies and negotiation behavior are actually occurring.
+
+## Use Cases
+
+CryptoVerifier is intended to support use cases including:
+
+- Cryptographic modernization assessments
+- Post-quantum readiness testing
+- TLS policy validation
+- Interoperability testing
+- Legacy-system modernization
+- Security engineering and test environments
+- Compliance and cryptographic assurance activities
+
+## Project Status
+
+CryptoVerifier is currently under active development.
+
+This repository initially provides public technical documentation and selected project information. Additional demonstrations, test artifacts, examples, and public components may be released as development progresses.
+
+Core or proprietary components may remain non-public.
+
+## Developed by Worksters
+
+CryptoVerifier is developed by **Worksters, Inc.**, a cybersecurity engineering company focused on cryptographic validation, secure legacy modernization, secure communications, and post-quantum readiness.
+
+Learn more at **[worksters.com](https://www.worksters.com)**.
