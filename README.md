@@ -1,8 +1,8 @@
 # CryptoVerifier
 
-**Independent cryptographic validation for modern and post-quantum TLS environments.**
+Independent TLS cryptographic validation and post-quantum readiness testing under development.
 
-CryptoVerifier is a Worksters-developed cybersecurity capability designed to independently test cryptographic behavior, protocol configuration, policy enforcement, and post-quantum readiness across TLS environments.
+CryptoVerifier is a Worksters-developed cybersecurity capability being developed to independently test observable TLS cryptographic behavior, protocol configuration, policy enforcement, and post-quantum readiness.
 
 The project is focused on helping organizations determine whether cryptographic controls are operating as intended — not simply whether encryption is enabled.
 
@@ -12,7 +12,7 @@ Modern systems increasingly depend on complex cryptographic configurations, evol
 
 CryptoVerifier is being developed to provide independent validation of that behavior.
 
-## Validation Flow
+## Conceptual Validation Flow
 
 **Target TLS Environment**  
 ↓  
