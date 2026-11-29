@@ -32,9 +32,9 @@ CryptoVerifier is being developed to provide independent validation of that beha
 **Policy Compliance Findings**  
 **PQC Readiness Findings**
 
-## Current Validation Areas
+## Validation Areas Under Development
 
-Development currently includes testing for:
+Current development and test design include:
 
 - TLS protocol versions
 - Cryptographic groups and key exchange behavior
