@@ -73,6 +73,14 @@ Additional technical documentation is available in the `docs` directory:
 - [Post-Quantum Readiness](docs/pqc-readiness.md)
 - [Test Categories](docs/test-categories.md)
 
+## Example Output
+
+An illustrative machine-readable validation result is available here:
+
+- [Sample Validation Result](examples/sample-result.json)
+
+The example is intentionally synthetic and does not represent a customer or operational environment.
+
 ## Project Status
 
 CryptoVerifier is currently under active development.
