@@ -8,7 +8,7 @@ The objective is not simply to determine whether encryption is enabled, but to d
 
 ## Validation Approach
 
-CryptoVerifier applies controlled test cases against a target TLS environment and observes the resulting protocol and cryptographic behavior.
+CryptoVerifier is being developed to apply controlled test cases against a target TLS environment and observe the resulting protocol and cryptographic behavior.
 
 The validation process generally follows this model:
 
@@ -20,7 +20,7 @@ The validation process generally follows this model:
 
 ## Types of Validation
 
-Current development areas include:
+Current development and test design areas include:
 
 ### TLS Protocol Validation
 
@@ -48,7 +48,7 @@ Testing whether environments intended to support hybrid post-quantum operation b
 
 ## Observed Behavior
 
-CryptoVerifier focuses on externally observable cryptographic behavior.
+The CryptoVerifier validation approach focuses on externally observable cryptographic behavior.
 
 Depending on the test case, observations may include:
 
