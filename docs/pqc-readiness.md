@@ -10,7 +10,7 @@ The goal is to validate observable cryptographic behavior during real protocol n
 
 Post-quantum migration is expected to involve periods where classical and post-quantum mechanisms operate together.
 
-CryptoVerifier development includes testing of hybrid TLS environments where classical cryptography and post-quantum key establishment are used together.
+CryptoVerifier development includes test design for hybrid TLS environments where classical cryptography and post-quantum key establishment are used together.
 
 Current areas of interest include hybrid key exchange involving ML-KEM.
 
@@ -49,7 +49,7 @@ CryptoVerifier is intended to support evaluation of this broader crypto-agility 
 
 ## Validation Perspective
 
-CryptoVerifier focuses on observable protocol behavior.
+The CryptoVerifier validation approach focuses on observable protocol behavior.
 
 The objective is to answer questions such as:
 
